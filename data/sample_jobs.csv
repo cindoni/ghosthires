@@ -1,0 +1,5 @@
+job_id,company,title,posted_date,status
+1,Example Company A,Software Engineer,2026-11-01,open
+2,Example Company B,Data Engineer,2026-10-15,closed
+3,Example Company A,Software Engineer,2026-11-20,open
+4,Example Company C,QA Intern,2026-11-28,open
