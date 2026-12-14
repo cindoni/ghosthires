@@ -12,6 +12,7 @@ The goal is to look at how long job listings stay open and how often they get re
 - Job listing API research
 - Greenhouse API snapshots
 - Basic duplicate and potential repost detection
+- Job listing age analysis
 
 ## Run locally
 
@@ -42,9 +43,17 @@ python3 src/detect_reposts.py data/snapshots/*.json
 
 This checks for listings with the same board, title and location but different job IDs. Seeing the same ID across multiple snapshots does not count as a repost. Matching listings could also be separate openings, so this is only a starting point.
 
+## Check listing age
+
+```sh
+python3 src/analyze_age.py data/snapshots/*.json
+```
+
+This calculates listing age as of the last time we saw the job. If the original publication date is missing, it uses the first snapshot where the job appeared instead. That gives us a minimum observed age, not the actual posting age. Update timestamps are not used as publication dates. Gaps between snapshots do not prove the listing stayed open the entire time.
+
 ## Next steps
 
 - Compare when matching listings appear and disappear
-- Track how long listings stay active
+- Combine listing age and potential repost signals into a basic score
 
 Still in development. Initial scaffold created with AI assistance.
