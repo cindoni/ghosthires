@@ -13,6 +13,7 @@ The goal is to look at how long job listings stay open and how often they get re
 - Greenhouse API snapshots
 - Basic duplicate and potential repost detection
 - Job listing age analysis
+- Initial review scoring
 
 ## Run locally
 
@@ -51,9 +52,17 @@ python3 src/analyze_age.py data/snapshots/*.json
 
 This calculates listing age as of the last time we saw the job. If the original publication date is missing, it uses the first snapshot where the job appeared instead. That gives us a minimum observed age, not the actual posting age. Update timestamps are not used as publication dates. Gaps between snapshots do not prove the listing stayed open the entire time.
 
+## Score listings
+
+```sh
+python3 -m src.risk_score data/snapshots/*.json
+```
+
+The score combines listing age (15 points at 30 days, 30 at 60, 50 at 90) and matching job IDs (20 points each, capped at 40). The maximum is 90. These weights are experimental and aren't probabilities. A low score can also mean we don't have enough history yet. Matching IDs may represent separate openings rather than reposts.
+
 ## Next steps
 
 - Compare when matching listings appear and disappear
-- Combine listing age and potential repost signals into a basic score
+- Test the scoring rules on more snapshots and summarize the results
 
 Still in development. Initial scaffold created with AI assistance.
