@@ -14,6 +14,7 @@ The goal is to look at how long job listings stay open and how often they get re
 - Basic duplicate and potential repost detection
 - Job listing age analysis
 - Initial review scoring
+- Summary report and demo results
 
 ## Run locally
 
@@ -60,9 +61,19 @@ python3 -m src.risk_score data/snapshots/*.json
 
 The score combines listing age (15 points at 30 days, 30 at 60, 50 at 90) and matching job IDs (20 points each, capped at 40). The maximum is 90. These weights are experimental and aren't probabilities. A low score can also mean we don't have enough history yet. Matching IDs may represent separate openings rather than reposts.
 
+## View a sample report
+
+```sh
+python3 -m src.report data/demo_snapshot.json
+```
+
+I added a small fictional dataset so the whole analysis can be tried without making any API requests. The report includes a graph of the review scores and a breakdown of where the points came from. See [demo results](docs/demo_report.md).
+
+All 26 unit tests passed during the initial report update. The API tests use mock responses, so they don't verify live API access.
+
 ## Next steps
 
-- Compare when matching listings appear and disappear
-- Test the scoring rules on more snapshots and summarize the results
+- Collect more snapshots over time and compare when listings appear and disappear
+- Check the scoring rules against real observations before drawing conclusions
 
 Still in development. Initial scaffold created with AI assistance.
