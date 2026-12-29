@@ -1,0 +1,72 @@
+[
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "1",
+    "title": "Software Engineer",
+    "location": "Atlanta",
+    "first_published": "2026-09-01",
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/1"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "2",
+    "title": "Software Engineer",
+    "location": "Atlanta",
+    "first_published": "2026-10-22",
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/2"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "3",
+    "title": "Software Engineer",
+    "location": "Atlanta",
+    "first_published": "2026-12-15",
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/3"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "4",
+    "title": "Data Engineer",
+    "location": "Atlanta",
+    "first_published": "2026-10-22",
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/4"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "5",
+    "title": "QA Intern",
+    "location": "Atlanta",
+    "first_published": "2026-12-15",
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/5"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "6",
+    "title": "Backend Developer",
+    "location": "Atlanta",
+    "first_published": null,
+    "checked_at": "2026-11-21",
+    "url": "https://example.invalid/jobs/6"
+  },
+  {
+    "source": "greenhouse",
+    "board": "fictional-demo",
+    "job_id": "6",
+    "title": "Backend Developer",
+    "location": "Atlanta",
+    "first_published": null,
+    "checked_at": "2026-12-26",
+    "url": "https://example.invalid/jobs/6"
+  }
+]
